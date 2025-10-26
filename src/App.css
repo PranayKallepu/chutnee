@@ -1,0 +1,83 @@
+/* app  */
+.card {
+  background-color: #009C86;
+}
+
+button {
+  cursor: pointer;
+  padding: auto;
+  border: none;
+  transition: transform 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* home  */
+.hero {
+  background-image: url('../src/assets/home-background.png');
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  position: relative;
+}
+
+ul {
+  list-style-type: none;
+  font-size: 14px;
+}
+
+/* table 0 */
+.table-container {
+  background-image: url('../src/assets/table.jpg');
+  background-position: center;
+  background-size: cover;
+}
+
+/* Social media cards */
+.tik-tok-card,
+.ig-card,
+.snap-card {
+  background-size: cover;
+  background-position: center;
+  height: 250px;
+  width: 100%;
+  max-width: 250px;
+  border-radius: 16px;
+  margin: 0 auto;
+  transition: transform 0.3s ease;
+}
+
+.tik-tok-card:hover,
+.ig-card:hover,
+.snap-card:hover {
+  transform: scale(1.05);
+}
+
+.tik-tok-card {
+  background-image: url('../src/assets/share-1.jpg');
+}
+
+.ig-card {
+  background-image: url('../src/assets/dish-1.jpg');
+}
+
+.snap-card {
+  background-image: url('../src/assets/about-2.jpg');
+}
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+  .tik-tok-card,
+  .ig-card,
+  .snap-card {
+    height: 200px;
+    max-width: 200px;
+  }
+}
+
+/* Add smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
